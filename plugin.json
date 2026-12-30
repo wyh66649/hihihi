@@ -1,0 +1,22 @@
+{
+  "name": "study-architect",
+  "displayName": "学习架构师 (Study Architect)",
+  "version": "0.1.0",
+  "description": "生成结构化学习包（Bloom 学习目标、DAG 知识图谱、知识点卡片、分阶段考题、阶段总结、期末考），通过本地零依赖纯离线 MCP 引擎持久化课程图谱、掌握度与待答题，使用 SM-2 算法调度复习，并导出单文件离线交互 HTML 天赋树。",
+  "suggestedPrompts": [
+    "我想用 6 周入门 Python 数据分析，帮我生成完整学习包",
+    "今天学什么？顺便看看我有哪些到期复习和待答题",
+    "查看我的学习进度并导出离线天赋树"
+  ],
+  "keywords": [
+    "study",
+    "learning",
+    "knowledge-graph",
+    "dag",
+    "sm2",
+    "spaced-repetition",
+    "bloom-taxonomy",
+    "talent-tree",
+    "offline"
+  ]
+}
